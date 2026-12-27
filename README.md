@@ -1,6 +1,6 @@
 # Viernes - Descarga para Android
 
-**[Descargar Viernes 1.0.3, compilación 5 (APK)](https://github.com/RoelIran/Viernes-descargas/releases/download/v1.0.3-5/Viernes-1.0.3-5.apk)**
+**[Descargar Viernes 1.0.4, compilación 6 (APK)](https://github.com/RoelIran/Viernes-descargas/releases/download/v1.0.4-6/Viernes-1.0.4-6.apk)**
 
 Si ya tenías Viernes, actualízala y vuelve a iniciar sesión con tu correo.
 
